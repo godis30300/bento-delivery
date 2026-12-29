@@ -1,0 +1,10 @@
+{
+    "name": "godis30300/bento-delivery",
+    "description": "Single-store PHP delivery and order tracking",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*"
+    }
+}
